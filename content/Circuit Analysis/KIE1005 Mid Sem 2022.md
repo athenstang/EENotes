@@ -7,7 +7,7 @@ tags:
 
 # KIE1005 Circuit Analysis 1: Test
 
-University of Malaya, Academic Session 2022/2023 Semester I, December 2022 (1 hour). 
+University of Malaya, Academic Session 2022/2023 Semester I, December 2022 (1 hour). Click a solution to expand it.
 
 ---
 
@@ -96,7 +96,11 @@ For the circuit shown in Figure Q1.
 >
 > **Wire c-d shorts c and d**
 >
+> ![[kie1005-test22-fig2a-step1.png]]
+>
 > $$R_{ab} = 10 + \frac{20R}{20 + R} + \frac{40 \times 40}{40 + 40} + 10$$
+>
+> ![[kie1005-test22-fig2a-step2.png]]
 >
 > $$40 + \frac{20R}{20 + R} = 50$$
 >
