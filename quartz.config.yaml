@@ -271,7 +271,6 @@ layout:
     content:
       positions:
         right: []
-    content: {}
     folder:
       exclude:
         - reader-mode
