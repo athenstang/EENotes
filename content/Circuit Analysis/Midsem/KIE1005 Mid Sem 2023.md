@@ -1,5 +1,5 @@
 ---
-title: KIE1005 Mid Semester Test (Dec 2023)
+title: KIE1005 MidSem 2023
 tags:
   - circuit-analysis
   - past-year

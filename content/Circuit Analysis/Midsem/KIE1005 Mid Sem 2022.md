@@ -1,5 +1,5 @@
 ---
-title: KIE1005 Test (Dec 2022)
+title: KIE1005 Midsem 2022
 tags:
   - circuit-analysis
   - past-year

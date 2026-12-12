@@ -1,5 +1,5 @@
 ---
-title: KIE1005 Mid Semester Test (Dec 2020)
+title: KIE1005 MidSem 2020
 tags:
   - circuit-analysis
   - past-year
