@@ -1,5 +1,5 @@
 ---
-title: KIE1003 Mid Test (Dec 2023)
+title: KIE1003 MidSem 2023
 tags:
   - digital-system
   - past-year
